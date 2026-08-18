@@ -1,0 +1,32 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA st1
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote st1 (24 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA st2
+
+
+NOTE: Read 24 rows from st1.
+NOTE: Wrote st2 (24 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA st_total
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote st_total (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYMEANS data=st2
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: ODS plot written: surveymeans_ci.spec.json
+NOTE: PROC SURVEYMEANS completed.

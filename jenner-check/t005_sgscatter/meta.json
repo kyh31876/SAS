@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sgscatter",
+  "source_file": "march 14th.sas",
+  "source_blob_sha": "7171a964458513d89ef937e69ae408c5c8699d52",
+  "source_commit": "497af2ff1e16c37eaa8d309a58d96a7a8e8d2844",
+  "notes": "PROC SGSCATTER scatter plot (number*id) over 20 inline observations. Data and PROC call copied verbatim from upstream lines 317-327."
+}

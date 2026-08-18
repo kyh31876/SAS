@@ -1,0 +1,9 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       pop
+Number of Obs Read   100
+Strata Variable      group
+Sample Size          10
+Sampling Weight      10.0000

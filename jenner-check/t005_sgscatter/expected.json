@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T01:00:00Z",
+  "_captured_run_id": "r_2f389d0748a04107a4a13bf29074bb60",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ex7_1 (20 rows, 2 columns).",
+    "NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

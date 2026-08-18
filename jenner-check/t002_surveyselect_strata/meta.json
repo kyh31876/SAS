@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_surveyselect_strata",
+  "source_file": "march 14th.sas",
+  "source_blob_sha": "7171a964458513d89ef937e69ae408c5c8699d52",
+  "source_commit": "497af2ff1e16c37eaa8d309a58d96a7a8e8d2844",
+  "notes": "Stratified simple random sample (n=10/stratum) via PROC SURVEYSELECT over a 1000-row synthetic population (2 groups). Logic copied verbatim from upstream lines 159-170; options obs=100 caps the DATA step's generated population to 100 rows for the captured run, so 'Number of Obs Read' (100) differs from an unbounded run (1000) -- selection mechanics are unaffected."
+}
