@@ -1,0 +1,32 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA data9
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 35 rows from DATALINES.
+NOTE: Wrote data9 (35 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA strata_prop2
+
+
+NOTE: Read 35 rows from data9.
+NOTE: Wrote strata_prop2 (35 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA strata_total
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote strata_total (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYMEANS data=strata_prop2
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: ODS plot written: surveymeans_ci.spec.json
+NOTE: PROC SURVEYMEANS completed.

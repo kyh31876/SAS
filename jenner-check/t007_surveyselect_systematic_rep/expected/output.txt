@@ -1,0 +1,9 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SYS
+Input Data Set       pop
+Number of Obs Read   100
+Sample Size          6
+Sampling Weight      16.6667
+Number of Replicates 10

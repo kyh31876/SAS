@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_surveymeans_strata",
+  "source_file": "march 14th.sas",
+  "source_blob_sha": "7171a964458513d89ef937e69ae408c5c8699d52",
+  "source_commit": "497af2ff1e16c37eaa8d309a58d96a7a8e8d2844",
+  "notes": "Stratified PROC SURVEYMEANS (3 strata: A/B/C) with inverse-probability weights, copied verbatim from upstream lines 212-241 (the clean/corrected version of this exercise -- the repo's earlier attempt at the same exercise, lines 179-207, has an author typo (are='C' instead of area='C') that leaves stratum C unweighted; that earlier block was not used for this bundle)."
+}

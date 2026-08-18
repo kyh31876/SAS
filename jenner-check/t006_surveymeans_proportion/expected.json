@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T01:00:00Z",
+  "_captured_run_id": "r_2c94e584e5ad4cf8b4bc5aff56f5bc5a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote strata_prop2 (35 rows, 4 columns).",
+    "NOTE: PROC SURVEYMEANS completed."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

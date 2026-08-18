@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_surveyselect_systematic_rep",
+  "source_file": "march 14th.sas",
+  "source_blob_sha": "7171a964458513d89ef937e69ae408c5c8699d52",
+  "source_commit": "497af2ff1e16c37eaa8d309a58d96a7a8e8d2844",
+  "notes": "Repeated systematic sampling (10 independent draws of n=6) via PROC SURVEYSELECT method=sys rep=10, over a 960-row synthetic population. Logic copied verbatim from upstream lines 473-480; options obs=100 caps the generated population to 100 rows for the captured run -- selection mechanics are unaffected."
+}

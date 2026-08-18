@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_surveymeans_total",
+  "source_file": "march 14th.sas",
+  "source_blob_sha": "7171a964458513d89ef937e69ae408c5c8699d52",
+  "source_commit": "497af2ff1e16c37eaa8d309a58d96a7a8e8d2844",
+  "notes": "Population-total estimate via PROC SURVEYMEANS over 9 inline observations (total=484). Data and PROC options copied verbatim from upstream lines 37-54; only extracted into a standalone bundle."
+}

@@ -1,0 +1,12 @@
+
+                        The SURVEYMEANS Procedure
+
+     Number of Observations Read         9
+     Number of Observations Used         9
+     Population Total                      484
+
+Variable                N            Mean       Std Error        Lower CL        Upper CL
+-----------------------------------------------------------------------------------------
+y                       9         40.8889          1.9909         36.2978         45.4799
+-----------------------------------------------------------------------------------------
+

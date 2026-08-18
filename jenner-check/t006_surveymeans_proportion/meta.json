@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_surveymeans_proportion",
+  "source_file": "중간_solution.sas",
+  "source_blob_sha": "a1e09346819057935542e644fca14eacb9b40662",
+  "source_commit": "497af2ff1e16c37eaa8d309a58d96a7a8e8d2844",
+  "notes": "Stratified proportion estimation (binary y, strata sex) via PROC SURVEYMEANS with inverse-probability weights. Copied verbatim from the midterm solutions file, problem 9 (upstream lines 53-84)."
+}

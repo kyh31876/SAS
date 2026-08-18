@@ -1,0 +1,14 @@
+
+                        The SURVEYMEANS Procedure
+
+     Number of Observations Read         24
+     Number of Observations Used         24
+     Sum of Weights                      285.00
+     Stratum Variable: area                3 Strata
+     Population Total                      300
+
+Variable                N            Mean       Std Error        Lower CL        Upper CL
+-----------------------------------------------------------------------------------------
+y                      24         26.2000          1.8663         22.3187         30.0813
+-----------------------------------------------------------------------------------------
+
